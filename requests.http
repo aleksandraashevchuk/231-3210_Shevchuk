@@ -1,0 +1,32 @@
+@hostname = http://localhost:8000
+
+### запрос на Retrieve C(R)UD — получить список всех разработчиков
+GET {{hostname}}/developers/
+Content-Type: application/json
+
+
+### запрос на Create (C)RUD — создать разработчика
+POST {{hostname}}/developers/
+Content-Type: application/json
+
+{
+    "name": "Aleksandra",
+    "surname": "Shevchuk",
+    "email": "alex.shevchuk.86@bk.ru",
+    "salary": 1000000,
+    "birth_date": "2006-04-12"
+}
+
+
+### запрос на Update CR(U)D — частично обновить данные разработчика
+PATCH {{hostname}}/developers/51/
+Content-Type: application/json
+
+{
+    "salary": 150000
+}
+
+
+### запрос на Destroy CRU(D) — удалить разработчика
+DELETE {{hostname}}/developers/51/
+Content-Type: application/json
