@@ -1,5 +1,5 @@
 
-from django.contrib import admin  # подключаем админ-сайт, встроенный в Django
+from django.contrib import admin  # подключаем админ-са, встроенный в Django
 from django.urls import path, include  # path — + один маршрут; include — вклеить набор маршрутов
 from rest_framework import routers   # импор роутеров DRF, генерирующих CRUD-пути
 from mainapp.views import DeveloperViewSet # импорт CRUD обработчика для Developer
